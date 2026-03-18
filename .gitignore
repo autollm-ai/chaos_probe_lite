@@ -1,0 +1,15 @@
+.idea/
+
+.idea/*
+
+dist/*
+./dist
+./build
+build/*
+
+install.sh
+
+.venv/
+.venv
+.venv/*
+
